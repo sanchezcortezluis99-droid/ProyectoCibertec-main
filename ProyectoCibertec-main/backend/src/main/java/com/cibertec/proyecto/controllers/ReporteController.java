@@ -14,6 +14,7 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api/reportes")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class ReporteController {
 
     private final PagoService pagoService;
@@ -73,3 +74,4 @@ public class ReporteController {
                 .body(new org.springframework.core.io.InputStreamResource(in));
     }
 }
+

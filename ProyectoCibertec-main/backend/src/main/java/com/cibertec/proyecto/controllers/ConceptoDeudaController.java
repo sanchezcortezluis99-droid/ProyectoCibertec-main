@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/conceptos-deuda")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class ConceptoDeudaController {
 
     private final ConceptoDeudaService conceptoDeudaService;

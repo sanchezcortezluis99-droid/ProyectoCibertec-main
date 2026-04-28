@@ -14,6 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/deudas")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class DeudaController {
 
     private final DeudaService deudaService;

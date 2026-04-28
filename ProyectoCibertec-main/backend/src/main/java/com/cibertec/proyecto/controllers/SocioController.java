@@ -25,6 +25,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/socios")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class SocioController {
 
     private final ISocioService socioService;

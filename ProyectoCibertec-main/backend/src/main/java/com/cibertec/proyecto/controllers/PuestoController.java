@@ -14,6 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/puestos")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class PuestoController {
 
     private final PuestoService puestoService;
